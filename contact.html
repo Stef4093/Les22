@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+        <link href="css/overschrijding.css" rel="stylesheet">
+        <title>Huiswerk Les 22 - Contact</title>
+    </head>
+    <body>
+        <nav class="py-2 bg-light border-bottom">
+            <div class="container d-flex flex-wrap">
+                <ul class="nav me-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link link-dark px-2">Startpagina</a></li>
+                    <li class="nav-item"><a href="overmij.html" class="nav-link link-dark px-2">Over mij</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link link-dark px-2 active" aria-current="page">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <header class="py-3 mb-4 border-bottom">
+            <div class="container d-flex flex-wrap justify-content-center">
+                <span class="fs-4">Contact</span>
+            </div>
+        </header>
+        <div class="container-md">
+            <h2>Neem contact met mij op</h2>
+            <form action="contact.html" method="post">
+                <table class="table table-striped">
+                <tr><th><label for="Naam">Naam: </label></th><td><input name="Naam" type="text" placeholder="Uw naam"></td></tr>
+                <tr><th><label for="Email">E-mailadres: </label></th><td><input name="Email" type="text" placeholder="Uw mailadres"></td></tr>
+                <tr><th><label for="Bericht">Bericht: </label></th><td><textarea name="Bericht" cols="100">Type hier uw bericht</textarea></td></tr>
+                <tr><th></th><td><input type="submit"></td></tr>
+                </table>
+            </form>
+        </div>
+        <footer>
+            © Alle rechten beschermd. S. Teske, 2025.
+        </footer>      
+    </body>
+</html>

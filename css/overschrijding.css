@@ -1,0 +1,17 @@
+img {
+    max-height: 200px;
+}
+
+footer {
+    height: 200px;
+    line-height: 200px;
+    background-color: grey;
+    vertical-align: middle;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 50px;
+}
+
+p {
+    margin-bottom: 30px;
+}
